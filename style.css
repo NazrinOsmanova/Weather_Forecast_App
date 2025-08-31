@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Montserrat", sans-serif
+}
+
+button {
+    cursor: pointer;
+}
+
+body {
+    height: 100vh;
+    background-color: teal;
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    /* color: white; */
+}
+
+main {
+    width: 44%;
+    background-image: url(img/default.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 20px;
+    /* padding: 45px; */
+    /* text-align: center; */
+}
+
+main section {
+    border-radius: 20px;
+    background-color: rgba(15, 43, 92, 0.2);
+    backdrop-filter: blur(4px);
+    /* padding: 25px; */
+    /* overflow: hidden; */
+}
+
+main section h1 {
+    font-size: 45px;
+}
+
+main section .search {
+    margin: 15px 0px;
+    /* display: flex; */
+    /* align-items: center; */
+    /* flex-direction: column; */
+    /* gap: 10px; */
+}
+
+main section .search input {
+    /* padding: 10px; */
+    border-radius: 10px;
+    font-size: 18px;
+    border: 1px solid gainsboro;
+    /* width: 100%; */
+}
+
+main section .search input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+main section .search button {
+    border-radius: 10px;
+    border: 2px solid transparent;
+    font-size: 20px;
+    transition: 0.2s;
+    background-color: #007bff;
+    /* width: 100%; */
+    /* padding: 10px; */
+    /* color: white; */
+}
+
+main section .search button:hover {
+    background-color: #294579;
+    transition: 0.2s;
+    border: 2px solid white;
+}
+
+main section>div:last-child {
+    /* display: flex; */
+    /* justify-content: space-between; */
+    /* margin-top: 20px; */
+}
+
+main section>div:last-child>div {
+    width: 20%;
+    gap: 10px;
+    font-size: 18px;
+    /* display: flex; */
+    /* text-align: left; */
+}
+
+main section h2,
+main section h3 {
+    margin: 10px 0px;
+}
+
+@media (max-width: 1300px) {
+    main section h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 1100px) {
+    main {
+        width: 60%;
+    }
+
+    main section h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 900px) {
+    main {
+        width: 80%;
+    }
+
+    main section h1 {
+        font-size: 30px;
+    }
+
+    main section>div:last-child>div {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 650px) {
+    main {
+        width: 80%;
+        padding: 20px;
+    }
+
+    main section .search button,
+    main section .search input {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 520px) {
+    main section>div:last-child>div {
+        margin-bottom: 20px;
+        width: 40%;
+    }
+
+    main section>div:last-child {
+        text-align: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    main section>div:last-child>div div {
+        display: flex;
+        gap: 15px;
+    }
+}
