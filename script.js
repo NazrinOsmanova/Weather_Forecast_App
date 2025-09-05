@@ -43,8 +43,6 @@ function updateWeatherDisplay(data) {
     elements.windSpeed.textContent = current.wind_kph;
     elements.humidity.textContent = current.humidity;
     elements.temperature2.textContent = current.temp_c;
-
-    console.log(current.condition.text);
 }
 
 async function getData() {
